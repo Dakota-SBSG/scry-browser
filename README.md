@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/scry.png" alt="SCRY Logo" width="140" />
+  <img src="assets/scry-light.png" alt="SCRY Logo" width="140" />
 </p>
 
 <h1 align="center">SCRY</h1>
