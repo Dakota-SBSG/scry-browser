@@ -1,0 +1,54 @@
+appId: com.scry.browser
+productName: SCRY
+copyright: Copyright © 2026 SCRY
+electronDist: node_modules/electron/dist
+directories:
+  output: release
+files:
+  - dist/**/*
+  - "!dist/**/*.map"
+  - "!node_modules/**/*"
+  - "!**/*.map"
+  - assets/**/*
+  - package.json
+asar: true
+asarUnpack:
+  - assets/**/*
+afterPack: scripts/after-pack.cjs
+extraResources:
+  - from: resources/tor
+    to: tor
+    filter:
+      - tor.exe
+      - geoip
+      - geoip6
+win:
+  icon: assets/scry.ico
+  executableName: SCRY
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: zip
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: SCRY
+  installerIcon: assets/scry.ico
+  uninstallerIcon: assets/scry.ico
+  artifactName: "SCRY-Setup-${version}.${ext}"
+mac:
+  icon: assets/scry.png
+  category: public.app-category.productivity
+  target:
+    - dmg
+linux:
+  icon: assets/scry.png
+  category: Network
+  target:
+    - AppImage

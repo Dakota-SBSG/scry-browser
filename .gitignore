@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+release/
+.cache/
+
+# Downloaded Tor runtime binaries (run `npm run fetch:tor` to download)
+resources/tor/
+
+# Local Windows launcher shortcuts (contain machine-specific paths)
+SCRY.lnk
+SCRY.bat
+assets/scry-orb.ico
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.env
+.env.*

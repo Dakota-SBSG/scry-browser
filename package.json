@@ -1,0 +1,46 @@
+{
+  "name": "scry-browser",
+  "productName": "SCRY",
+  "author": "SCRY",
+  "version": "1.0.0",
+  "description": "SCRY — A minimalist, hardened, privacy-focused desktop web browser with ARX-512 cascade encryption.",
+  "main": "dist/main/index.cjs",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "fetch:tor": "node scripts/fetch-tor.mjs",
+    "build:electron": "node scripts/build-electron.mjs",
+    "build:electron:dev": "node scripts/build-electron.mjs --dev",
+    "build:renderer": "vite build",
+    "build": "npm run build:electron && npm run build:renderer",
+    "build:bytecode": "node scripts/compile-bytecode.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test-core.mjs",
+    "start": "npm run build && electron .",
+    "package:dir": "npm run build:electron && npm run build:bytecode && electron-builder --dir",
+    "package": "npm run build:renderer && npm run package:dir",
+    "dist": "npm run build && npm run build:bytecode && electron-builder --win nsis zip"
+  },
+  "dependencies": {
+    "electron-store": "^10.0.1",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.24.2",
+    "postcss": "^8.4.49",
+    "resedit": "^1.7.2",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
