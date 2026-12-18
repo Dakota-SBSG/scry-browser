@@ -1,4 +1,8 @@
-# SCRY
+<p align="center">
+  <img src="assets/scry.png" alt="SCRY Logo" width="140" />
+</p>
+
+<h1 align="center">SCRY</h1>
 
 **A minimalist, hardened, zero-telemetry desktop web browser** built with Electron (`WebContentsView`), React, TypeScript, Tailwind CSS, and Zustand.
 
