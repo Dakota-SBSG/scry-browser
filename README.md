@@ -4,6 +4,11 @@
 
 <h1 align="center">SCRY</h1>
 
+<p align="center">
+  <strong>See the entire web. Let nothing see you back.</strong><br />
+  <em>One-way glass for the internet — gaze freely into the web while blinding trackers, ISPs, ad networks, and prying eyes from ever reaching your data.</em>
+</p>
+
 **A minimalist, hardened, zero-telemetry desktop web browser** built with Electron (`WebContentsView`), React, TypeScript, Tailwind CSS, and Zustand.
 
 SCRY combines a lightweight, clutter-free interface with triple-layer **ARX-512 cascade encryption**, **Eye Pokers** multi-layer ad & tracker blocking, **DNS-over-HTTPS**, an **Encrypted Password Manager** with inline Shadow DOM autofill, and a **built-in free Tor 3-hop VPN** with a fail-closed Kill Switch.
